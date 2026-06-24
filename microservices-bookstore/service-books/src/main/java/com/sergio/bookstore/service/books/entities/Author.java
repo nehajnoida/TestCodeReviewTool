@@ -50,7 +50,7 @@ public class Author {
     private String lastName;
 
     @OneToMany(mappedBy = "author", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.EAGER)
-    private List<Book> books = new ArrayList<>();
+    private List<Book> books;
 
 
 }
